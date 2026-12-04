@@ -94,8 +94,8 @@ Antes da área de desenvolvimento, atuei em rotinas **administrativas e financei
 ## ✦ GitHub Stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=eduardobellini&show_icons=true&hide_border=true&bg_color=0b1026&title_color=ff7a59&icon_color=ffb347&text_color=8fb3c9" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=eduardobellini&layout=compact&hide_border=true&bg_color=0b1026&title_color=ff7a59&text_color=8fb3c9" />
+  <img src="./stats.svg" width="49%" alt="GitHub stats"/>
+  <img src="./langs.svg" width="49%" alt="Top linguagens"/>
 </p>
 
 <p align="center">
